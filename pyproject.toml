@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hostconfigaudit"
+version = "1.0.0"
+description = "With a domain account, read the security settings of Windows hosts remotely — the registry values and local groups that decide credential theft, relaying and local privilege escalation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "windows", "hardening", "credentialed-scan", "registry", "local-admins"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/HostConfigAudit"
+Issues = "https://github.com/BegdeBekir/HostConfigAudit/issues"
+
+[project.scripts]
+hostconfigaudit = "hostconfigaudit.cli:main"
+
+[tool.setuptools]
+packages = ["hostconfigaudit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
