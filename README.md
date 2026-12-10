@@ -4,6 +4,10 @@
 
 **With a domain account, read the security settings of Windows hosts remotely — the registry values and local groups that decide credential theft, relaying and local privilege escalation.**
 
+![HostConfigAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Network scans see what a host exposes; a credentialed review sees how it is configured. HostConfigAudit logs in over
 SMB with a domain account that is local administrator on the targets (or has remote registry rights), reads the
 relevant registry values through the remote registry (WINREG) and the local Administrators group through SAMR / LSA,
